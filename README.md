@@ -143,7 +143,7 @@ I use this space to share practical implementations, learning experiments, testi
 
 | Project | Description |
 |---|---|
-| AI Testing Agents | Experiments with AI-powered testing |
+| AI Testing Agents | https://github.com/venkatesanl12/AITesterBlueprint5x |
 | Playwright Framework | UI and API automation examples |
 | ETL Testing Framework | Data validation and ETL testing utilities |
 | SQL Testing | SQL queries and data validation examples |
