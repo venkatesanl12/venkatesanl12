@@ -144,7 +144,7 @@ I use this space to share practical implementations, learning experiments, testi
 | Project | Description |
 |---|---|
 | AI Testing Agents | https://github.com/venkatesanl12/AITesterBlueprint5x |
-| Playwright Framework | UI and API automation examples |
+| Playwright Framework (UI and API) | https://github.com/venkatesanl12/OpenCartWebAPIFW|
 | ETL Testing Framework | Data validation and ETL testing utilities |
 | SQL Testing | SQL queries and data validation examples |
 | QE Resources | Quality Engineering practices and templates |
