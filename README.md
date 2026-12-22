@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=800&lines=Quality+Engineering+Leadership;Enterprise+Quality+Transformation;ETL+%7C+Big+Data+%7C+Data+Quality;Test+Automation+%7C+AI-Driven+Testing;Building+Engineering+Excellence" alt="Animated introduction" />
+<img src="/Users/venkatesanlakshmanan/Downloads/Engineering Quality at Scale (2).png" />
 
 </div>
 
