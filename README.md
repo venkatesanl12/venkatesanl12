@@ -144,8 +144,7 @@ I use this space to share practical implementations, learning experiments, testi
 | Project | Description |
 |---|---|
 | AI Testing Agents | https://github.com/venkatesanl12/AITesterBlueprint5x |
-| Playwright Framework (UI and API) | https://github.com/venkatesanl12/OpenCartWebAPIFW
-                                      https://github.com/venkatesanl12/OAuth-api-pw-framework|
+| Playwright Framework (UI and API) | https://github.com/venkatesanl12/OpenCartWebAPIFW , https://github.com/venkatesanl12/OAuth-api-pw-framework|
 | Rest Assured Framework | https://github.com/venkatesanl12/July2025APIFramework|
 | ETL Testing Framework | Data validation and ETL testing utilities |
 | QE Resources | Quality Engineering practices and templates |
